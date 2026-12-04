@@ -1,0 +1,5 @@
+{
+  "/api/sync/status/route": "app/api/sync/status/route.js",
+  "/page": "app/page.js",
+  "/vlan/page": "app/vlan/page.js"
+}
